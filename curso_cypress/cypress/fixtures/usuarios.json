@@ -1,0 +1,54 @@
+{
+  "usuarios": [
+    {
+      "name": "Tony Stark",
+      "email": "tony.stark@alura.com.br",
+      "password": "IronMan#2025"
+    },
+    {
+      "name": "Natasha Romanoff",
+      "email": "natasha.romanoff@alura.com",
+      "password": "BlackWidow!88"
+    },
+    { 
+      "name": "Steve Rogers",
+      "email": "steve.rogers@alura.com.br",
+      "password": "Capit@oAmerica99"
+    },
+    {
+      "name": "Bruce Banner",
+      "email": "bruce.banner@alura.com",
+      "password": "HulkSmash123"
+    },
+    {
+      "name": "Clint Barton",
+      "email": "clint.barton@alura.com.br",
+      "password": "Arqueiro*2024"
+    },
+    {
+      "name": "Wanda Maximoff",
+      "email": "wanda.maximoff@alura.com",
+      "password": "Sc@rletWitch77"
+    },
+    {
+      "name": "Sam Wilson",
+      "email": "sam.wilson@alura.com.br",
+      "password": "Falcon#456"
+    },
+    {
+      "name": "Bucky Barnes",
+      "email": "bucky.barnes@alura.com",
+      "password": "W1nterSoldier!"
+    },
+    {
+      "name": "Carol Danvers",
+      "email": "carol.danvers@alura.com.br",
+      "password": "CapMarvel2025"
+    },
+    {
+      "name": "T'Challa",
+      "email": "tchalla@alura.com",
+      "password": "BlackP@nther90"
+    }
+  ]
+}
